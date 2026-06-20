@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>By Sla1</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-image: url('https://images.hdqwalls.com/wallpapers/grafitti-4k-iv.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            background-repeat: no-repeat;
+
+            color: #e0e0e0;
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            line-height: 1.7;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+
+            position: relative;
+        }
+
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.65);
+            z-index: 0;
+        }
+
+        .card {
+            position: relative;
+            z-index: 1;
+            max-width: 540px;
+            width: 100%;
+            background-color: rgba(26, 26, 26, 0.85);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 20px;
+            padding: 40px 32px;
+            text-align: center;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+        }
+
+        .avatar {
+            width: 110px;
+            height: 110px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid rgba(255, 255, 255, 0.2);
+            margin-bottom: 18px;
+            background-color: #2a2a2a;
+        }
+
+        h1 {
+            font-size: 2rem;
+            font-weight: 600;
+            letter-spacing: -0.5px;
+            margin-bottom: 6px;
+            color: #ffffff;
+        }
+
+        .subtitle {
+            color: rgba(255, 255, 255, 0.55);
+            font-size: 0.9rem;
+            margin-bottom: 24px;
+            font-weight: 400;
+            letter-spacing: 0.5px;
+        }
+
+        hr {
+            border: none;
+            height: 1px;
+            background-color: rgba(255, 255, 255, 0.1);
+            margin: 24px 0;
+        }
+
+        .bio {
+            text-align: left;
+            font-size: 1rem;
+            color: rgba(255, 255, 255, 0.75);
+            margin-bottom: 24px;
+            white-space: pre-line;
+        }
+
+        .audio-block {
+            margin-bottom: 24px;
+        }
+
+        .audio-label {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: rgba(255, 255, 255, 0.4);
+            margin-bottom: 10px;
+        }
+
+        .audio-player {
+            width: 100%;
+            height: 40px;
+            border-radius: 20px;
+            background-color: rgba(37, 37, 37, 0.7);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            overflow: hidden;
+        }
+
+        audio {
+            width: 100%;
+            height: 100%;
+            border-radius: 20px;
+            outline: none;
+        }
+
+        audio::-webkit-media-controls-panel {
+            background-color: #1e1e1e;
+            border-radius: 20px;
+        }
+
+        audio::-webkit-media-controls-current-time-display,
+        audio::-webkit-media-controls-time-remaining-display {
+            color: #c0c0c0;
+            font-size: 0.8rem;
+        }
+
+        audio::-webkit-media-controls-play-button,
+        audio::-webkit-media-controls-mute-button,
+        audio::-webkit-media-controls-volume-slider {
+            filter: invert(0.85);
+        }
+
+        .links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            justify-content: center;
+            margin-bottom: 16px;
+        }
+
+        .btn {
+            text-decoration: none;
+            color: #ffffff;
+            background-color: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            padding: 10px 22px;
+            border-radius: 40px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: all 0.25s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            backdrop-filter: blur(6px);
+            -webkit-backdrop-filter: blur(6px);
+        }
+
+        .btn:hover {
+            background-color: #ffffff;
+            color: #0f0f0f;
+            border-color: #ffffff;
+        }
+
+        .footer-note {
+            font-size: 0.75rem;
+            color: rgba(255, 255, 255, 0.3);
+            margin-top: 16px;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <!-- ФОТО -->
+        <img 
+            src="https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6970fa544c0a714c8ebd769b_69711e00a22ac2671fd405be/scale_1200" 
+            alt="Sla1" 
+            class="avatar"
+            loading="lazy"
+        >
+
+        <h1>Sla1</h1>
+        <p class="subtitle">By Sla1</p>
+
+        <hr>
+
+        <div class="bio">
+            Меня зовут Феликс. Я любитель музыки и игр, живу в Российской Федерации, в городе Краснодар.
+
+            Я начинающий стример — в основном стримлю любимую игру Majestic RP, иногда играю в Counter-Strike 2.
+
+            Рассказать о себе мне, в принципе, больше и не о чем.
+        </div>
+
+        <!-- ТРЕК — DROPBOX ПРЯМАЯ ССЫЛКА -->
+        <div class="audio-block">
+            <p class="audio-label">🎵 Love Track</p>
+            <div class="audio-player">
+                <audio controls preload="metadata">
+                    <source src="https://www.dropbox.com/scl/fi/lrhw22df8pi0ubpjs7c9n/fallen777angel_-_gladiatorrycar_78213332.mp3?rlkey=e2ozgo04j8rz3uor61mfo1ype&st=8oz1g0hm&dl=1" type="audio/mpeg">
+                    Твой браузер не поддерживает аудио.
+                </audio>
+            </div>
+        </div>
+
+        <!-- КНОПКИ -->
+        <div class="links">
+            <a href="https://t.me/sla1t2" target="_blank" rel="noopener" class="btn">📧 Telegram</a>
+            <a href="https://discord.com/users/sla1t2" target="_blank" rel="noopener" class="btn">🎮 Discord</a>
+        </div>
+
+        <p class="footer-note">всегда на связи • By Sla1</p>
+    </div>
+</body>
+</html>
